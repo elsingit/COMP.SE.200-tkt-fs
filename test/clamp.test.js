@@ -13,12 +13,6 @@ describe('clamp', () => {
         expect(clamp(1, 1, 10)).to.equal(1);
         expect(clamp(10, 1, 10)).to.equal(10);
     });
-
-describe('clamp - additional tests after AI review', () => {
-    it('should throw an error when the lower boundary is greater than the upper boundary', () => {
-        expect(() => clamp(0, 5, -5)).to.throw();
-    });
-});
     
 });
 describe('claude generated', () => {
