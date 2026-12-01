@@ -1,5 +1,5 @@
 import { expect } from 'chai'
-import every from './every.js'
+import every from '../src/every.js'
 
 describe('every()', () => {
   it('returns false when one or more elements do not pass the predicate test', () => {
@@ -12,17 +12,17 @@ describe('every()', () => {
     expect(every([2, 4, 16], number => number % 2 === 0)).to.equal(true);
     expect(every([18, 20, 4], number => number % 2 === 0)).to.equal(true);
   });
-  it('handles arguments correctly in predicate', () => {
+  //it('handles arguments correctly in predicate', () => {
     //predicate got correct seed, index and table from each call (create table, create predicate, filter)
     //^use deep.equal from Chai
-  });
+  //});
 
-  it('returns an empty array for empty, nullish and undefined values', () => {
+  //it('returns an empty array for empty, nullish and undefined values', () => {
         //[]
         //null
         //undefined
-  });
+  //});
 
-  it('stops after finding the first falsey element', () => {
-  });
+  //it('stops after finding the first falsey element', () => {
+  //});
 });

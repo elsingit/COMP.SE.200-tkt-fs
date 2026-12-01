@@ -1,5 +1,5 @@
 import { expect } from 'chai'
-import get from './get.js'
+import get from '../src/get.js'
 
 describe('get', function () {
 
