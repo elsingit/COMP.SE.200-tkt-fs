@@ -27,7 +27,7 @@ function filter(array, predicate) {
   const length = array == null ? 0 : array.length
   //const result fixed by Elsi, wrongful initialization caused 
   //empty arrays to return [[]] instead of []
-  const result = [[]]
+  const result = []
 
   while (++index < length) {
     const value = array[index]
