@@ -12,17 +12,9 @@ describe('every()', () => {
     expect(every([2, 4, 16], number => number % 2 === 0)).to.equal(true);
     expect(every([18, 20, 4], number => number % 2 === 0)).to.equal(true);
   });
-  //it('handles arguments correctly in predicate', () => {
-    //predicate got correct seed, index and table from each call (create table, create predicate, filter)
-    //^use deep.equal from Chai
-  //});
+  it('returns true when the array is empty', function () {
+  const result = every([], n => n > 0)
 
-  //it('returns an empty array for empty, nullish and undefined values', () => {
-        //[]
-        //null
-        //undefined
-  //});
-
-  //it('stops after finding the first falsey element', () => {
-  //});
+  expect(result).to.equal(true)
+  })
 });
