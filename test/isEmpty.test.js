@@ -1,7 +1,7 @@
 import { expect } from 'chai';
 import isEmpty from '../src/isEmpty.js';
 
-describe('isEmpty() by Elsi', () => {
+describe('isEmpty() by Elsi based on test plan', () => {
   it('returns true for nullish and empty collection values', () => {
     expect(isEmpty(null)).to.equal(true);
     expect(isEmpty(undefined)).to.equal(true);

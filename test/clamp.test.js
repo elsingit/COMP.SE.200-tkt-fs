@@ -3,7 +3,7 @@ import { expect } from 'chai';
 import assert from 'node:assert/strict'
 import clamp from '../src/clamp.js';
 
-describe('clamp', () => {
+describe('clamp by Essi based on test plan', () => {
     it('should clamp a value within the specified range', () => {
         expect(clamp(5, 1, 10)).to.equal(5);
         expect(clamp(0, 1, 10)).to.equal(1);
